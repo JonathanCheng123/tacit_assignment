@@ -14,7 +14,7 @@ Most of the code is a vibe coded abomination.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/JonathanCheng123/tacit_assignment
 cd text-prompt-server
 ```
 
