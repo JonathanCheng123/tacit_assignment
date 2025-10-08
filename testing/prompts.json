@@ -1,0 +1,46 @@
+{
+  "default": [
+    {
+      "id": "prompt_0",
+      "text": "Chapter 1, Passage 1: The morning sun cast golden rays across the valley, awakening a world eager for discovery.",
+      "metadata": { "chapter": 1, "difficulty": "easy" }
+    },
+    {
+      "id": "prompt_1",
+      "text": "Chapter 1, Passage 2: As the traveler adjusted his pack, the trail ahead shimmered with promise and uncertainty.",
+      "metadata": { "chapter": 1, "difficulty": "medium" }
+    },
+    {
+      "id": "prompt_2",
+      "text": "Chapter 2, Passage 3: Clouds gathered in the distance, whispering of the storm that would test every ounce of resolve.",
+      "metadata": { "chapter": 2, "difficulty": "medium" }
+    },
+    {
+      "id": "prompt_3",
+      "text": "Chapter 2, Passage 4: By dusk, the traveler had found shelter beneath an ancient oak, its roots tangled with forgotten stories.",
+      "metadata": { "chapter": 2, "difficulty": "hard" }
+    }
+  ],
+  "sci_fi_adventure": [
+    {
+      "id": "sf_prompt_0",
+      "text": "Chapter 1, Passage 1: The ship’s engines hummed softly as it drifted past the rings of Saturn, a symphony of light and silence.",
+      "metadata": { "chapter": 1, "genre": "sci-fi", "difficulty": "medium" }
+    },
+    {
+      "id": "sf_prompt_1",
+      "text": "Chapter 1, Passage 2: Captain Rhea studied the holographic map, each blinking light representing a world yet to be explored.",
+      "metadata": { "chapter": 1, "genre": "sci-fi", "difficulty": "easy" }
+    },
+    {
+      "id": "sf_prompt_2",
+      "text": "Chapter 2, Passage 3: A distress signal pierced through the ship’s communication array — faint, coded, and decades old.",
+      "metadata": { "chapter": 2, "genre": "sci-fi", "difficulty": "medium" }
+    },
+    {
+      "id": "sf_prompt_3",
+      "text": "Chapter 3, Passage 4: As the crew descended onto the uncharted planet, the sky shimmered with unfamiliar constellations.",
+      "metadata": { "chapter": 3, "genre": "sci-fi", "difficulty": "hard" }
+    }
+  ]
+}
